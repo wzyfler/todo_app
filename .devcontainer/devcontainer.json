@@ -1,0 +1,22 @@
+{
+  "name": "Flutter Todo App - 云端开发环境",
+  "build": {
+    "dockerfile": "Dockerfile"
+  },
+  "forwardPorts": [8080],
+  "postCreateCommand": "flutter pub get && flutter doctor",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "Dart-Code.flutter",
+        "Dart-Code.dart-code",
+        "GitHub.copilot"
+      ],
+      "settings": {
+        "editor.formatOnSave": true,
+        "editor.rulers": [80]
+      }
+    }
+  },
+  "remoteUser": "cirrus"
+}
